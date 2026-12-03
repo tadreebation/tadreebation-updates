@@ -1,11 +1,18 @@
 {
- "ver": "1.7",
- "date": "2026-11-27",
+ "ver": "1.8",
+ "date": "2026-12-03",
  "notes": [
-  "رابط المتابعة: المتدرب يتابع خطته من جواله ويرسل نتائجه بالواتساب",
-  "لصق رد المتدرب يحفظ إنجازه وأوزانه ومتابعته تلقائياً"
+  "جرس تنبيهات، وتنبيه ثابت قبل المواعيد بنصف ساعة",
+  "صفحة التقارير مع الطباعة والتصدير",
+  "كل القوالب والرسائل في مكان واحد",
+  "تسجيل حضور سريع بضغطة، وبطاقة عضوية رقمية للمتدرب",
+  "تعديل تمارين الخطة، وطباعة أنظف للخطة",
+  "صورة متدرب كبيرة مع ضبط موضعها، وتعديل القياسات السابقة",
+  "صور لكل التمارين، وتمارين منزلية، وتمارينك الخاصة في المكتبة",
+  "مقارنة تلقائية لكل المتدربين وأفضل 3",
+  "نافذة تأكيد أنيقة، وإصلاح رجوع المدرب المحذوف، وترجمة إنجليزية كاملة"
  ],
- "url": "https://raw.githubusercontent.com/tadreebation/tadreebation-updates/main/setup-1.7.exe",
- "sha256": "6dad0958d1728abf423160abaf421a441fb856cde00e6bab92540c0301e7362d",
- "sig": "NOKcpqlOQglHNhTfgwHSJUth8ILTiQ8qBR4VfrCXNp23ZrmbZlZDilZ5O3MmzkjS6i_2-ur2xd1e1STaIz5jww"
+ "url": "https://raw.githubusercontent.com/tadreebation/tadreebation-updates/main/setup-1.8.exe",
+ "sha256": "2b8aceb40f79301ad2ef74b9945c381e0731f6cb7439d7c5ddedced20e111616",
+ "sig": "h8MueSExonkBXrVt5xAq2ZiLgA6o5aCeC3UNObnJb57vbo2t6SvH9zUGNsYn2KkBR3zzziT8irBPLNnk2ajY_g"
 }
